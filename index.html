@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Average Finder</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace, sans-serif, bold;
+            background-color: #D1FAFF;
+            padding: 40px;
+            max-width: 400px;
+            margin: auto;
+            border: 10px dashed #6A8EAE;
+            border-radius: 10px;
+            box-shadow: 0 0 100px #6A8EAE(0, 0, 0, 0.1);
+            color: #032624;
+        }
+
+        h2 {
+            text-align: center;
+            color: #032624;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #9BD1E5;
+            border-radius: 5px;
+            font-size: 16px;
+            background-color: #9BD1E5;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #6A8EAE;
+            color: #032624;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: 'Courier New', Courier, monospace, sans-serif, bold;
+        }
+
+        button:hover {
+            background-color: #4D677D;
+        }
+
+        p {
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        #average, #result {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <h2>Find the average of customers you have in a week!</h2>
+
+    <p>Monday:</p>
+    <input id="mon" type="text">
+
+    <p>Tuesday:</p>
+    <input id="tues" type="text">
+
+    <p>Wednesday:</p>
+    <input id="wed" type="text">
+
+    <p>Thursday:</p>
+    <input id="thurs" type="text">
+
+    <p>Friday:</p>
+    <input id="fri" type="text">
+
+    <button py-click="compute_average">Compute</button>
+
+    <p>Average Number of Customers in a Week: <span id="average"></span></p>
+    <p>Is it enough? <span id="result"></span></p>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
